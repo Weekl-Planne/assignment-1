@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/resource/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="/resource/fontawesome/css/all.css">
+    <link rel="stylesheet" href="/resource/css/style.css">
+    <script src="/resource/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
+    <script src="/resource/jq/jquery.js"></script>
+    <script src="/resource/js/script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!-- header -->
+    <header>
+        <div class="header flex aic jcsb container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="logo" title="logo">
+            </a>
+
+            <div class="menu_list flex aic jcc">
+                <a href="info.html" class="menu">정원 정보</a>
+                <a href="#" class="menu">버스킹</a>
+                <a href="sub.html" class="menu">관람/체험</a>
+                <a href="#" class="menu">마이페이지</a>
+            </div>
+
+            <div class="util flex aic jce gap-1">
+                <div class="circle_btn login" data-bs-target="#login_modal" data-bs-toggle="modal"><i class="fa fa-user"></i></div>
+                <div class="circle_btn join" data-bs-target="#join_modal" data-bs-toggle="modal"><i class="fa fa-user-plus"></i></div>
+
+                <a href="#" class="circle_btn"><i class="fa fa-bars-staggered"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 회원가입 -->
+    <div class="modal fade" id="join_modal">
+        <div class="modal-dialog modal-dialog-centered">
+            <form action="/join_controls" method="POST" enctype="multipart/form-data" class="modal-content">
+                <div class="modal-header flex aic jcsb">
+                    <div class="modal-title">회원가입 모달</div>
+                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
+                </div>
+                <div class="modal-body col-flex gap-2">
+                    <div class="col-flex">
+                        <small>아이디</small>
+                        <input type="text" class="form-control" name="id" id="id">
+                    </div>
+
+                    <div class="col-flex">
+                        <small>비밀번호</small>
+                        <input type="password" class="form-control" name="pw" id="pw">
+                    </div>
+
+                    <div class="col-flex">
+                        <small>이름</small>
+                        <input type="text" class="form-control" name="name" id="name">
+                    </div>
+
+                    <div class="col-flex">
+                        <small>카테고리</small>
+                        <select name="category" id="category" class="form-select">
+                            <option value="" selected hidden>카테고리를 선택해주세요.</option>
+                        </select>
+                    </div>
+
+                    <div class="col-flex">
+                        <small>프로필</small>
+                        <input type="file" class="form-control" name="profile" id="profile">
+                    </div>
+
+                    <div class="btn btn-primary">회원가입</div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 로그인 -->
+    <div class="modal fade" id="login_modal">
+        <form action="/login_controls" method="POST" class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header flex aic jcsb">
+                    <div class="modal-title">로그인 모달</div>
+                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
+                </div>
+                <div class="modal-body col-flex gap-2">
+                    <div class="col-flex">
+                        <small>아이디</small>
+                        <input type="text" class="form-control" name="id" id="id">
+                    </div>
+
+                    <div class="col-flex">
+                        <small>비밀번호</small>
+                        <input type="password" class="form-control" name="pw" id="pw">
+                    </div>
+
+                    <div class="btn btn-primary">로그인</div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- content -->
+    <main>
+        <!-- 정원 버스킹 안내 영역 -->
+        <section class="gradient_back">
+            <div class="container busking">
+                <div class="title">
+                    <p>GyeongNam Garden busking guide</p>
+                    <h1>정원 버스킹 안내 영역</h1>
+                </div>
+    
+                <div class="box flex aic jcc gap-3 jcsb">
+                    <div class="left col-flex gap-5">
+    
+                        <div class="crom flex aic jcc gap-1">
+                            <i class="fa fa-star"></i>
+                            <div> 2025 NEW</div>
+                        </div>
+    
+                        <div class="main">
+                            2025경남정원 <span>버스킹 가이드</span> <br>
+                            영역입니다.
+                        </div>
+    
+                        <p>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellat similique <br>
+                            modi nulla ipsum quas numquam earum repellendus, ex suscipit tempore <br>
+                            repellat asperiores magnam eos. Earum aut ad eum. Magnam qui fuga veritatis <br>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores ipsum <br>
+                            nostrum nemo magni ducimus necessitatibus blanditiis dolorum distinctio. 
+                        </p>
+    
+                        <div class="item_box col-flex gap-1">
+                            <div class="item_list grid g-3 gap-1">
+                                <div class="item flex aic jcs gap-1"><i class="fa fa-guitar"></i> <div>기타</div></div>
+                                <div class="item flex aic jcs gap-1"><i class="fa fa-radio"></i> 피아노</div>
+                                <div class="item flex aic jcs gap-1"><i class="fa fa-microphone"></i> <div>보컬</div></div>
+                            </div>
+
+                            <div class="item_list grid g-2 gap-1">
+                                <div class="item flex aic jcs gap-1"><i class="fa fa-music"></i> 버스킹 신청하기</div>
+                                <div class="item flex aic jcs gap-1"><i class="fa fa-user"></i> <div>상세일정 보기</div></div>
+                            </div>
+                        </div>
+    
+                    </div>
+    
+                    <div class="right flex aic jce">
+                        <div class="img por">
+                            <i class="poa fa fa-book"></i>
+                            <i class="poa fa fa-heart"></i>
+    
+                            <img src="resource/제공이미지/24.jpg" alt="#" title="#">
+    
+                            <div class="text_box poa flex aic jcs gap-1">
+                                <i class="fa fa-music"></i>
+                                <div class="col-flex">
+                                    <p>Live Music</p>
+                                    <div>정원에서 즐기는 버스킹</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 정원 리스트 영역 -->
+        <section>
+            <div class="container garden_list">
+                <div class="title">
+                    <p>GyeongNam Garden garden list</p>
+                    <h1>정원 리스트 영역</h1>
+                </div>
+    
+                <div class="box col-flex gap-2">
+                    <div class="tab_box flex aic jce gap-2">
+                        <input type="text" id="search" placeholder="검색어를 입력해주세요." class="form-control">
+                        <div class="btn btn-primary"><i class="fa fa-search"></i> 검색</div>
+                    </div>
+
+                    <div class="item_list grid g-2 gap-2">
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/물빛소리정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">물빛소리정원</div>
+                                    <div class="tag">010-3588-6453</div>
+                                    <div class="tag">통영시</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/통영동백커피식물원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">통영동백커피식물원</div>
+                                    <div class="tag">010-3557-9634</div>
+                                    <div class="tag">통영시</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/해솔찬정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">해솔찬정원</div>
+                                    <div class="tag">055-643-0564</div>
+                                    <div class="tag">통영시</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/엄마의정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">엄마의정원</div>
+                                    <div class="tag">010-3884-1100</div>
+                                    <div class="tag">밀양시</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/녹색교육정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">녹색교육정원</div>
+                                    <div class="tag">010-5574-7176</div>
+                                    <div class="tag">양산시</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/느티나무의 사랑.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">느티나무의 사랑</div>
+                                    <div class="tag">055-912-5551</div>
+                                    <div class="tag">양산시</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/만년교정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">만년교정원</div>
+                                    <div class="tag">010-9431-2277</div>
+                                    <div class="tag">창녕군</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/그레이스정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">그레이스정원</div>
+                                    <div class="tag">055-673-1803</div>
+                                    <div class="tag">고성군</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/토피어리정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">토피어리정원</div>
+                                    <div class="tag">010-2851-2978</div>
+                                    <div class="tag">남해군</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/화계리정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">화계리정원</div>
+                                    <div class="tag">010-4074-6444</div>
+                                    <div class="tag">남해군</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/하미앙정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">하미앙정원</div>
+                                    <div class="tag">055-964-2500</div>
+                                    <div class="tag">함양군</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="item col-flex aic por">
+                            <div class="img">
+                                <img src="resource/정원리스트/이수미팜베리정원.jpg" alt="#" title="#">
+                            </div>
+                            
+                            <div class="text_box poa">
+                                <div class="tag_box flex aic jcs gap-1 por">
+                                    <div class="tag">이수미팜베리정원</div>
+                                    <div class="tag">055-945-1789</div>
+                                    <div class="tag">거창군</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+        <!-- footer -->
+    <footer>
+        <div class="footer  col-flex gap-4 jcsb">
+            <div class="container top flex aic jcsb gap-3">
+                <div class="col-flex gap-3">
+                    <a href="/" class="logo">
+                        <img src="/logo.png" alt="logo" title="logo">
+                    </a>
+
+                    <div class="col-flex">
+                        "편안한 마음의 쉼터" 일상에서 벗어나 여유롭고 편안한 시간을 보내세요.
+                    </div>
+
+                    <div class="col-flex info_box gap-1">
+                        <div class="flex aic jcs gap-2">
+                            <i class="fa fa-envelope"></i> <p>ansanSchool@gmail.com</p>
+                        </div>
+                        <div class="flex aic jcs gap-2">
+                            <i class="fa fa-phone"></i> <p>010-7103-7116</p>
+                        </div>
+                        <div class="flex aic jcs gap-2">
+                            <i class="fa fa-location-dot"></i> <p>경기도 안산시</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-flex jcsb">
+                    <div class="line">MENU</div>
+
+                    <div class="item_list col-flex gap-1">
+                        <div class="item flex aic jcs gap-1">
+                            <i class="fa fa-leaf"></i>
+                            <p> 개인정보 처리방침</p>
+                        </div>
+                        <div class="item flex aic jcs gap-1">
+                            <i class="fa fa-leaf"></i>
+                            <p> 저작권 보호정책</p>
+                        </div>
+                        <div class="item flex aic jcs gap-1">
+                            <i class="fa fa-leaf"></i>
+                            <p> 도로명 주소안내</p>
+                        </div>
+                        <div class="item flex aic jcs gap-1">
+                            <i class="fa fa-leaf"></i>
+                            <p> 사이트오류 신고</p>
+                        </div>
+                        <div class="item flex aic jcs gap-1">
+                            <i class="fa fa-leaf"></i>
+                            <p> 이용안내</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-flex gap-3 jcsb">
+                    <div class="line">SNS</div>
+
+                    <p>
+                        다양한 SNS 채널에서 저희와 함께하세요. 최신 소식과 <br>
+                        이벤트를 만나보실 수 있습니다.
+                    </p>
+
+                    <div class="item_list grid g-2 gap-1">
+                        <div class="item col-flex aic jcc gap-1">
+                            <i class="fab fa-instagram"></i>
+                            <p>instagram</p>
+                        </div>
+
+                        <div class="item col-flex aic jcc gap-1">
+                            <i class="fab fa-facebook"></i>
+                            <p>facebook</p>
+                        </div>
+
+                        <div class="item col-flex aic jcc gap-1">
+                            <i class="fab fa-twitter"></i>
+                            <p>twitter</p>
+                        </div>
+
+                        <div class="item col-flex aic jcc gap-1">
+                            <i class="fab fa-youtube"></i>
+                            <p>youtube</p>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+
+            <div class="middle_line container"></div>
+
+            <div class="bottom flex aic jcc container">COPYRIGHT ⓒ 2022 YEOSU INFORMATION SCIENCE HIGH SCHOOL WEB DESIGN AND DEVELOPMENT CLUB ALL RIGHTS RESERVED.</div>
+        </div>
+    </footer>
+</body>
+</html>
