@@ -3,26 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/resource/bootstrap-5.3.8-dist/css/bootstrap.css">
-    <link rel="stylesheet" href="/resource/fontawesome/css/all.css">
-    <link rel="stylesheet" href="/resource/css/style.css">
-    <script src="/resource/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
-    <script src="/resource/jq/jquery.js"></script>
-    <script src="/resource/js/script.js"></script>
+    <link rel="stylesheet" href="./resource/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="./resource/fontawesome/css/all.css">
+    <link rel="stylesheet" href="./resource/css/style.css">
+    <script src="./resource/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
+    <script src="./resource/jq/jquery.js"></script>
+    <script src="./resource/js/script.js"></script>
     <title>Document</title>
 </head>
 <body>
     <!-- header -->
     <header>
         <div class="header flex aic jcsb container">
-            <a href="index.html" class="logo">
-                <img src="logo.png" alt="logo" title="logo">
+            <a href="./index.html" class="logo">
+                <img src="./logo.png" alt="logo" title="logo">
             </a>
 
             <div class="menu_list flex aic jcc">
-                <a href="info.html" class="menu">정원 정보</a>
+                <a href="./info.html" class="menu">정원 정보</a>
                 <a href="#" class="menu">버스킹</a>
-                <a href="sub.html" class="menu">관람/체험</a>
+                <a href="./sub.html" class="menu">관람/체험</a>
                 <a href="#" class="menu">마이페이지</a>
             </div>
 
@@ -34,73 +34,6 @@
             </div>
         </div>
     </header>
-
-    <!-- 회원가입 -->
-    <div class="modal fade" id="join_modal">
-        <div class="modal-dialog modal-dialog-centered">
-            <form action="/join_controls" method="POST" enctype="multipart/form-data" class="modal-content">
-                <div class="modal-header flex aic jcsb">
-                    <div class="modal-title">회원가입 모달</div>
-                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
-                </div>
-                <div class="modal-body col-flex gap-2">
-                    <div class="col-flex">
-                        <small>아이디</small>
-                        <input type="text" class="form-control" name="id" id="id">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>비밀번호</small>
-                        <input type="password" class="form-control" name="pw" id="pw">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>이름</small>
-                        <input type="text" class="form-control" name="name" id="name">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>카테고리</small>
-                        <select name="category" id="category" class="form-select">
-                            <option value="" selected hidden>카테고리를 선택해주세요.</option>
-                        </select>
-                    </div>
-
-                    <div class="col-flex">
-                        <small>프로필</small>
-                        <input type="file" class="form-control" name="profile" id="profile">
-                    </div>
-
-                    <div class="btn btn-primary">회원가입</div>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- 로그인 -->
-    <div class="modal fade" id="login_modal">
-        <form action="/login_controls" method="POST" class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header flex aic jcsb">
-                    <div class="modal-title">로그인 모달</div>
-                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
-                </div>
-                <div class="modal-body col-flex gap-2">
-                    <div class="col-flex">
-                        <small>아이디</small>
-                        <input type="text" class="form-control" name="id" id="id">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>비밀번호</small>
-                        <input type="password" class="form-control" name="pw" id="pw">
-                    </div>
-
-                    <div class="btn btn-primary">로그인</div>
-                </div>
-            </div>
-        </form>
-    </div>
 
     <!-- 메인 -->
     <main>
@@ -139,8 +72,8 @@
         <div class="footer  col-flex gap-4 jcsb">
             <div class="container top flex aic jcsb gap-3">
                 <div class="col-flex gap-3">
-                    <a href="index.html" class="logo">
-                        <img src="logo.png" alt="logo" title="logo">
+                    <a href="./index.html" class="logo">
+                        <img src="./logo.png" alt="logo" title="logo">
                     </a>
 
                     <div class="col-flex">

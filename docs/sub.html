@@ -3,26 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/resource/bootstrap-5.3.8-dist/css/bootstrap.css">
-    <link rel="stylesheet" href="/resource/fontawesome/css/all.css">
-    <link rel="stylesheet" href="/resource/css/style.css">
-    <script src="/resource/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
-    <script src="/resource/jq/jquery.js"></script>
-    <script src="/resource/js/script.js"></script>
+    <link rel="stylesheet" href="./resource/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="./resource/fontawesome/css/all.css">
+    <link rel="stylesheet" href="./resource/css/style.css">
+    <script src="./resource/bootstrap-5.3.8-dist/js/bootstrap.js"></script>
+    <script src="./resource/jq/jquery.js"></script>
+    <script src="./resource/js/script.js"></script>
     <title>Document</title>
 </head>
 <body>
     <!-- header -->
     <header>
         <div class="header flex aic jcsb container">
-            <a href="index.html" class="logo">
-                <img src="logo.png" alt="logo" title="logo">
+            <a href="./index.html" class="logo">
+                <img src="./logo.png" alt="logo" title="logo">
             </a>
 
             <div class="menu_list flex aic jcc">
-                <a href="info.html" class="menu">정원 정보</a>
+                <a href="./info.html" class="menu">정원 정보</a>
                 <a href="#" class="menu">버스킹</a>
-                <a href="sub.html" class="menu">관람/체험</a>
+                <a href="./sub.html" class="menu">관람/체험</a>
                 <a href="#" class="menu">마이페이지</a>
             </div>
 
@@ -34,74 +34,6 @@
             </div>
         </div>
     </header>
-
-    <!-- 회원가입 -->
-    <div class="modal fade" id="join_modal">
-        <div class="modal-dialog modal-dialog-centered">
-            <form action="/join_controls" method="POST" enctype="multipart/form-data" class="modal-content">
-                <div class="modal-header flex aic jcsb">
-                    <div class="modal-title">회원가입 모달</div>
-                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
-                </div>
-                <div class="modal-body col-flex gap-2">
-                    <div class="col-flex">
-                        <small>아이디</small>
-                        <input type="text" class="form-control" name="id" id="id">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>비밀번호</small>
-                        <input type="password" class="form-control" name="pw" id="pw">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>이름</small>
-                        <input type="text" class="form-control" name="name" id="name">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>카테고리</small>
-                        <select name="category" id="category" class="form-select">
-                            <option value="" selected hidden>카테고리를 선택해주세요.</option>
-                        </select>
-                    </div>
-
-                    <div class="col-flex">
-                        <small>프로필</small>
-                        <input type="file" class="form-control" name="profile" id="profile">
-                    </div>
-
-                    <div class="btn btn-primary">회원가입</div>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- 로그인 -->
-    <div class="modal fade" id="login_modal">
-        <form action="/login_controls" method="POST" class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header flex aic jcsb">
-                    <div class="modal-title">로그인 모달</div>
-                    <div class="btn btn-primary" data-bs-dismiss="modal">닫기</div>
-                </div>
-                <div class="modal-body col-flex gap-2">
-                    <div class="col-flex">
-                        <small>아이디</small>
-                        <input type="text" class="form-control" name="id" id="id">
-                    </div>
-
-                    <div class="col-flex">
-                        <small>비밀번호</small>
-                        <input type="password" class="form-control" name="pw" id="pw">
-                    </div>
-
-                    <div class="btn btn-primary">로그인</div>
-                </div>
-            </div>
-        </form>
-    </div>
-
 
     <!-- content -->
     <main>
@@ -154,7 +86,7 @@
                             <i class="poa fa fa-book"></i>
                             <i class="poa fa fa-heart"></i>
     
-                            <img src="resource/제공이미지/24.jpg" alt="#" title="#">
+                            <img src="./resource/제공이미지/24.jpg" alt="#" title="#">
     
                             <div class="text_box poa flex aic jcs gap-1">
                                 <i class="fa fa-music"></i>
@@ -186,7 +118,7 @@
                     <div class="item_list grid g-2 gap-2">
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/물빛소리정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/물빛소리정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -200,7 +132,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/통영동백커피식물원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/통영동백커피식물원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -214,7 +146,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/해솔찬정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/해솔찬정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -228,7 +160,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/엄마의정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/엄마의정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -242,7 +174,7 @@
                         
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/녹색교육정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/녹색교육정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -256,7 +188,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/느티나무의 사랑.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/느티나무의 사랑.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -270,7 +202,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/만년교정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/만년교정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -284,7 +216,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/그레이스정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/그레이스정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -298,7 +230,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/토피어리정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/토피어리정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -312,7 +244,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/화계리정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/화계리정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -326,7 +258,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/하미앙정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/하미앙정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -340,7 +272,7 @@
 
                         <div class="item col-flex aic por">
                             <div class="img">
-                                <img src="resource/정원리스트/이수미팜베리정원.jpg" alt="#" title="#">
+                                <img src="./resource/정원리스트/이수미팜베리정원.jpg" alt="#" title="#">
                             </div>
                             
                             <div class="text_box poa">
@@ -363,8 +295,8 @@
         <div class="footer  col-flex gap-4 jcsb">
             <div class="container top flex aic jcsb gap-3">
                 <div class="col-flex gap-3">
-                    <a href="/" class="logo">
-                        <img src="/logo.png" alt="logo" title="logo">
+                    <a href="./index.html" class="logo">
+                        <img src="./logo.png" alt="logo" title="logo">
                     </a>
 
                     <div class="col-flex">

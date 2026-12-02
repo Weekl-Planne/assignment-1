@@ -76,7 +76,7 @@ const Chart = {
     ctx : false,
 
     async init() {
-        Chart.data = await $.get(`/api/chart.json?d=${new Date().getTime()}`);
+        Chart.data = await $.get(`./api/chart.json?d=${new Date().getTime()}`);
         Chart.ctx = $("#chart")[0].getContext("2d");
         Chart.hook();
         Chart.setTabs();
