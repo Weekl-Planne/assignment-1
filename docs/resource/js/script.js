@@ -7,7 +7,7 @@ const App = {
     init() {
         Panorama.init();
         if(location.pathname.includes("info")) Chart.init();
-        if(location.pathname.includes("index") || location.pathname.includes("#") || (!location.pathname.includes("info") && !location.pathname.includes("sub") && location.pathname.includes("detail"))) $("header").addClass("main-header");
+        if(location.pathname.includes("index") || location.pathname.includes("#") || !(!location.pathname.includes("info") && !location.pathname.includes("sub") && location.pathname.includes("detail"))) $("header").addClass("main-header");
         if(location.pathname.includes("sub")) Gardens.init();
         if(location.pathname.includes("detail")) Calendar.init();
     }
