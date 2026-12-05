@@ -20,6 +20,7 @@
     box-sizing: border-box;
     letter-spacing: calc(-1em / 16);
     word-break: keep-all;
+    user-select: none;
     font-family: "A";
     padding: 0;
     margin: 0;
