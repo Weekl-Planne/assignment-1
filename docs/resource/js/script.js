@@ -5,11 +5,9 @@ const radian = v => Math.PI / 180 * v;
 
 const App = {
     init() {
-
         Panorama.init();
         if(location.pathname.includes("info")) Chart.init();
-
-        if(location.pathname == "/") $("header").addClass("main-header");
+        if(location.pathname.includes("index")) $("header").addClass("main-header");
         if(location.pathname.includes("sub")) Gardens.init();
         if(location.pathname.includes("detail")) Calendar.init();
     }
@@ -62,7 +60,7 @@ const Panorama = {
     open(e) {
         const name = $(e.currentTarget).data("name");
 
-        $(".panorama .cube .box").css(`background-image`, `url(../resource/정원/${name}.png)`);
+        $(".panorama .cube .box").css(`background-image`, `url(./resource/정원/${name}.png)`);
         $(".panorama .cube").css({transform: `rotateX(0deg) rotateY(0deg)`})
         $(".panorama_box").removeClass("inv");
     },
@@ -229,7 +227,7 @@ const Gardens = {
     data : [],
 
     async init() {
-        Gardens.data = await $.get("/getGardens");
+        Gardens.data = await $.get("./api/gardens.json");
         Gardens.data = Gardens.data.sort((a, b) => a.name.localeCompare(b.name));
         Gardens.setItem(Gardens.data);
         Gardens.hook();
@@ -250,7 +248,7 @@ const Gardens = {
     setItem(data) {
         $(".garden_list .item_list").html(data.map(v => {
             return `
-                <a href='/detail/${v.id}' class="item col-flex aic por">
+                <div class="item col-flex aic por">
                     <div class="img">
                         <img src="/resource/image/gardens/${v.image}" alt="#" title="#">
                     </div>
@@ -262,48 +260,9 @@ const Gardens = {
                             <div class="tag">${v.location.split(" ")[1]}</div>
                         </div>
                     </div>
-                </a>
+                </div>
             `
         }))
-    }
-}
-
-const Calendar = {
-    plann : [],
-    day : [ "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday",],
-
-    async init() {
-        Calendar.plann = await $.get(`/getPlann/$${new Date().getTime()}`);
-        Calendar.setDate();
-    },
-
-    setDate() {
-        const date = new Date();
-        const last = new Date(date.getFullYear(), date.getMonth() + 1, 0);
-        const first = new Date(date.getFullYear(), date.getMonth(), 1);
-
-        let html = "";
-        for(let i = 0; i < first.getDay(); i++) {html += `<small class=""></small>`}
-        for(let i = 1; i <= last.getDate(); i++) {html += `<small>${i}</small>`;}
-        
-        let text = [];
-        for(let i = 0; i <= 6; i++) {
-            const now = new Date(date.getFullYear(), date.getMonth() + 1, new Date().getDate() + (3 - i)).getDate() == date.getDate();
-            if(!(new Date().getDate() + (3 - i) > last.getDate()) && !(new Date().getDate() + (3 - i) < 1)) {
-                text.push(`
-                    <div class="col-flex aic jcc date ${now ? "now" : ""}">
-                        <div>${new Date().getDate() + (3 - i)}</div>
-                        <small>${Calendar.day[i]}</small>
-                    </div>
-                `)
-            } else text.push(`<div class="col-flex aic jcc date"></div>`)
-        }
-
-        $(".calendar .small_calendar .bottom").html(html);
-        $(".calendar .year").html(`${date.getFullYear()}년 ${date.getMonth() + 1}월`);
-        $(".calendar .month").html(`${date.getMonth() + 1}월`);
-        $(".calendar .today").html(`${date.getDate().toString().padStart(2, 0)}일`);
-        $(".calendar .date_box > .col-flex:nth-child(1) .grid").html(text.reverse())
     }
 }
 
